@@ -4,7 +4,7 @@ title: Personal interests
 permalink: /personal/
 ---
 
-[Back to my academic homepage](/)
+[Back to my academic homepage](https://cardenaspenaluisa-svg.github.io/)
 
 ### Hobbies
 
