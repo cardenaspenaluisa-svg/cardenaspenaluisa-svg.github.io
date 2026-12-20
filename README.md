@@ -1,5 +1,3 @@
-## cardenaspenaluisa-svg.github.io
-
 # Luis Agustín Pena
 
 Mathematician and university lecturer working in algebraic combinatorics.
