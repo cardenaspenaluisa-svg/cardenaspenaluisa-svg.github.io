@@ -1,13 +1,21 @@
 # Luis Agustín Pena
 
-Mathematician and university lecturer working in algebraic combinatorics.
+**Mathematician and University Lecturer**  
+Instituto de Matemáticas, Universidad de Talca  
+Talca, Chile
 
-**Affiliation:** Instituto de Matemáticas, Universidad de Talca, Chile  
-**Email:** [cardenaspenaluisa@gmail.com](mailto:cardenaspenaluisa@gmail.com)  
-**Curriculum vitae:** [Download CV (PDF)](CV_Luis_Pena.pdf)
-**Ph.D Thesis:** https://inst-mat.utalca.cl/wp-content/uploads/2026/08/Tesis_de_doctorado_version_LuisCardenas2026.pdf
+[Email](mailto:cardenaspenaluisa@gmail.com) ·
+[Curriculum Vitae (PDF)](CV_Luis_Pena.pdf) ·
+[Ph.D. Thesis (PDF)](https://inst-mat.utalca.cl/wp-content/uploads/2026/08/Tesis_de_doctorado_version_LuisCardenas2026.pdf) ·
+[Publications](#publications) ·
+[Preprints](#preprints)
 
-I am currently seeking postdoctoral positions in algebraic combinatorics. I am particularly interested in opportunities involving symmetric and nonsymmetric functions, tableau combinatorics, and connections with representation theory.
+---
+
+I am a mathematician working in **algebraic combinatorics**, with
+particular interests in symmetric and nonsymmetric functions,
+tableau combinatorics, and their connections with representation
+theory.
 
 ## Research interests
 
