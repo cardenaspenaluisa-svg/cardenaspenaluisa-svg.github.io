@@ -5,10 +5,12 @@ Instituto de Matemáticas, Universidad de Talca
 Talca, Chile
 
 [Email](mailto:cardenaspenaluisa@gmail.com) ·
+[ORCID](https://orcid.org/0009-0003-4159-1265) ·
 [Curriculum Vitae (PDF)](CV_Luis_Pena.pdf) ·
 [Ph.D. Thesis (PDF)](https://inst-mat.utalca.cl/wp-content/uploads/2026/08/Tesis_de_doctorado_version_LuisCardenas2026.pdf) ·
 [Publications](#publications) ·
 [Preprints](#preprints)
+
 
 ---
 
