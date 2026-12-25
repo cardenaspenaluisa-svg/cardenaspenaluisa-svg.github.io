@@ -44,7 +44,7 @@ Throughout my academic career, I have combined research with university teaching
 
 We establish an enumerative correspondence between parking functions whose secondary *dinv* vanishes and permutations with ordered cycle decompositions. Our proof relies on a recurrence that connects these two combinatorial families.
 
-3. **Luis Agustín Cárdenas Pena**.
+2. **Luis Agustín Cárdenas Pena**.
    “Recortando polígonos, de las tijeras a la generalización”
    [“Cutting polygons: From scissors to generalizations”].
    *Revista de Educación Matemática* **35**(2) (2020), 51–69.
@@ -61,14 +61,14 @@ A mathematics education article written in Spanish. Starting from a mathematical
 
 I applied the supremum characterization of right keys to study the images under RSK of matrices supported on arbitrary Ferrers diagrams. Combining this construction with Schützenberger involution yields Cauchy identities for skew Ferrers shapes, involving simultaneous conditions on left and right keys and polynomial bases indexed by Bruhat intervals.
 
-3. Luc Lapointe and **Luis Pena**.
+2. Luc Lapointe and **Luis Pena**.
    “A new characterization of right keys, and the *m*-symmetric Schur functions at *t* = 0.”
    Preprint (2026).
    [arXiv:2608.13276](https://arxiv.org/abs/2608.13276).
 
 We introduce a characterization of right key tableaux based on suprema of decreasing subwords. Its compatibility with Knuth equivalence and RSK allows us to obtain tableau models for *m*-symmetric Schur functions, establish bijective Cauchy identities, and derive connections with Demazure atoms and characters.
 
-5. Luc Lapointe and **Luis Pena**.
+3. Luc Lapointe and **Luis Pena**.
    “A proof of the *m*-Symmetric Macdonald positivity at *t* = 1.”
    Preprint (2026).
    [arXiv:2608.10223](https://arxiv.org/abs/2608.10223).
